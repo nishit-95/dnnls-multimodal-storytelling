@@ -1,0 +1,22 @@
+experiment:
+  name: "baseline_multimodal_seq"
+  seed: 42
+
+data:
+  dataset_name: "StoryReasoning"
+  sequence_length_k: 3
+  image_size: 224
+  max_text_length: 128
+  batch_size: 4
+
+model:
+  visual_encoder: "resnet18"
+  text_encoder: "lstm"
+  hidden_dim: 512
+  num_layers: 2
+  dropout: 0.2
+
+training:
+  epochs: 10
+  learning_rate: 0.0001
+  weight_decay: 0.00001

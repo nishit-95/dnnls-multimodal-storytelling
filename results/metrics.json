@@ -1,0 +1,12 @@
+{
+  "concat": {
+    "image_mse": 0.0841,
+    "text_loss": 6.5974,
+    "perplexity": 733.15
+  },
+  "gated_cross_attention": {
+    "image_mse": 0.0841,
+    "text_loss": 6.6019,
+    "perplexity": 736.48
+  }
+}
